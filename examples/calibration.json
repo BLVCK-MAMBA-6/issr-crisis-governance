@@ -1,0 +1,41 @@
+{
+  "origin": "SYNTHETIC_HELDOUT_BINARY_GRID_NOT_REAL_VALIDATION",
+  "description": "Separate artificial calibration outcomes; never fit on the four evaluation windows.",
+  "bins": [
+    {
+      "logit": -5.888877958333,
+      "positive": 5,
+      "total": 100
+    },
+    {
+      "logit": -3.469202110776,
+      "positive": 15,
+      "total": 100
+    },
+    {
+      "logit": -1.694595720774,
+      "positive": 30,
+      "total": 100
+    },
+    {
+      "logit": 0.0,
+      "positive": 50,
+      "total": 100
+    },
+    {
+      "logit": 1.694595720774,
+      "positive": 70,
+      "total": 100
+    },
+    {
+      "logit": 3.469202110776,
+      "positive": 85,
+      "total": 100
+    },
+    {
+      "logit": 5.888877958333,
+      "positive": 95,
+      "total": 100
+    }
+  ]
+}

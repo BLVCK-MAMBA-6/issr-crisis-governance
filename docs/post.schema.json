@@ -1,0 +1,108 @@
+{
+  "additionalProperties": false,
+  "description": "Ephemeral upstream input; never exported as a decision or user profile.\n\nScores are binary high-distress-versus-other scores. Convert a multiclass\nmodel's high-distress probability upstream before supplying primary_prob.\nnegative_sentiment is an upstream intensity in [0,1], not computed here.",
+  "properties": {
+    "event_id": {
+      "minLength": 1,
+      "title": "Event Id",
+      "type": "string"
+    },
+    "author_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Author Hash",
+      "type": "string"
+    },
+    "county_fips": {
+      "pattern": "^01\\d{3}$",
+      "title": "County Fips",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "text": {
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "primary_logit": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Primary Logit"
+    },
+    "primary_prob": {
+      "anyOf": [
+        {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Primary Prob"
+    },
+    "lexical_prob": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Lexical Prob",
+      "type": "number"
+    },
+    "negative_sentiment": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Negative Sentiment",
+      "type": "number"
+    }
+  },
+  "required": [
+    "event_id",
+    "author_hash",
+    "county_fips",
+    "timestamp",
+    "text",
+    "lexical_prob",
+    "negative_sentiment"
+  ],
+  "title": "Post",
+  "type": "object",
+  "oneOf": [
+    {
+      "required": [
+        "primary_logit"
+      ],
+      "properties": {
+        "primary_logit": {
+          "type": "number"
+        },
+        "primary_prob": {
+          "type": "null"
+        }
+      }
+    },
+    {
+      "required": [
+        "primary_prob"
+      ],
+      "properties": {
+        "primary_prob": {
+          "type": "number"
+        },
+        "primary_logit": {
+          "type": "null"
+        }
+      }
+    }
+  ]
+}

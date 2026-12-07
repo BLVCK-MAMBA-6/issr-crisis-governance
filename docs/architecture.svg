@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="499.27559055118115" height="131" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 131" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499.27559055118115" height="131"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-131)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="103" width="211" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="42.724900000000005" y="112" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,224) scale(1,-1)">Upstream scores + ephemeral text</text>
+			<rect x="260" y="103" width="239.27559055118115" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="317.3136952755906" y="112" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,224) scale(1,-1)">Frozen history + county adjacency</text>
+			<rect x="0" y="61" width="211" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="45.6769" y="70" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,140) scale(1,-1)">Quality + uncertainty / abstention</text>
+			<rect x="260" y="61" width="239.27559055118115" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="327.6866952755906" y="70" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,140) scale(1,-1)">Author-level county statistics</text>
+			<rect x="0" y="8" width="95" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="16.048900000000003" y="17" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,34) scale(1,-1)">Aggregate ledger</text>
+			<rect x="120" y="8" width="180" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="160.554" y="17" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,34) scale(1,-1)">Four-state research routing</text>
+			<rect x="332" y="8" width="167.27559055118115" height="25" rx="4" ry="4" style="stroke: rgb(82%,87%,89%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="369.60299527559056" y="17" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,34) scale(1,-1)">Shared statewide context</text>
+			<path d="M 105,103 L 105,86 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="105 86, 102.7 91, 107.3 91" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 211,73 L 260,73 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 73, 255 70.7, 255 75.3" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 375,103 L 375,86 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="375 86, 372.7 91, 377.3 91" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 409,61 L 409,33 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="409 33, 406.7 38, 411.3 38" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 300,61 L 235,33 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="235 33, 238.6821 37.09047, 240.502 32.86577" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 332,20 L 300,20 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="300 20, 305 22.3, 305 17.7" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+			<path d="M 120,20 L 95,20 Z" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="95 20, 100 22.3, 100 17.7" style="stroke: rgb(14%,42%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,45%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

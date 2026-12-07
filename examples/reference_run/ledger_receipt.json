@@ -1,0 +1,6 @@
+{
+  "hash_algorithm": "SHA-256",
+  "head_hash": "e4972c46783a162376cb286fd9b6c156ceba596f0790dc93dcfd69a65d2b24d3",
+  "note": "Store this count/head outside the writable output folder for meaningful tamper detection.",
+  "record_count": 268
+}

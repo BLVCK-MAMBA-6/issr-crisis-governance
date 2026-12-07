@@ -1,0 +1,10 @@
+{
+  "artifact_id": "4b756437aab7d42e4693eb181297b1131665dd528182b1a2e7b45d97679bbc7f",
+  "brier_after": 0.1457142857142857,
+  "brier_before": 0.1564451817280954,
+  "n": 700,
+  "nll_after": 0.4510463495676372,
+  "nll_before": 0.5348092243905564,
+  "origin": "SYNTHETIC_HELDOUT_BINARY_GRID_NOT_REAL_VALIDATION",
+  "temperature": 1.9999999814
+}

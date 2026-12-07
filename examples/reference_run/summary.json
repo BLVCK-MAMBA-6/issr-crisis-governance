@@ -1,0 +1,140 @@
+{
+  "policy": {
+    "abstention_max": 0.4,
+    "acceleration_scale": 0.2,
+    "baseline_day_n_min": 5,
+    "baseline_sd_floor": 0.05,
+    "bucket_hours": 6,
+    "burst_author_cap_per_bucket": 1,
+    "burst_limit_per_hour": 5,
+    "county_state_ratio_max": 1.5,
+    "credible_width_max": 0.35,
+    "disagreement_max": 0.25,
+    "entropy_max_nats": 0.6,
+    "escalate_score": 0.7,
+    "escalate_z": 2.5,
+    "escalation_quality_loss_max": 0.35,
+    "escalation_volume_ratio": 1.2,
+    "high_probability": 0.7,
+    "history_days": 14,
+    "jaccard_threshold": 0.85,
+    "lift_scale": 0.2,
+    "low_probability": 0.3,
+    "minimum_elevated_neighbors": 1,
+    "n_min": 15,
+    "neighbor_z_min": 2.0,
+    "prior_strength_max": 100.0,
+    "prior_strength_min": 5.0,
+    "statewide_county_z_min": 2.0,
+    "statewide_coverage_min": 40,
+    "statewide_elevated_fraction_min": 0.6,
+    "statewide_elevated_min": 40,
+    "statewide_multiplier": 0.35,
+    "statewide_nonadjacent_min": 3,
+    "statewide_z_min": 2.5,
+    "sustained_bucket_n_min": 4,
+    "sustained_buckets": 3,
+    "sustained_rate_excess": 0.15,
+    "watch_score": 0.4,
+    "window_hours": 72
+  },
+  "scenarios": [
+    {
+      "all_county_states": {
+        "AUTO_ARCHIVE": 64,
+        "HUMAN_ESCALATION": 3
+      },
+      "scenario": "genuine_local_cluster",
+      "target_counties": [
+        "01073",
+        "01115",
+        "01117"
+      ],
+      "target_states": {
+        "HUMAN_ESCALATION": 3
+      }
+    },
+    {
+      "all_county_states": {
+        "ABSTAIN_INSUFFICIENT_DATA": 1,
+        "AUTO_ARCHIVE": 66
+      },
+      "scenario": "rural_small_sample_noise",
+      "target_counties": [
+        "01131"
+      ],
+      "target_states": {
+        "ABSTAIN_INSUFFICIENT_DATA": 1
+      }
+    },
+    {
+      "all_county_states": {
+        "AUTO_ARCHIVE": 23,
+        "WATCHLIST": 44
+      },
+      "scenario": "statewide_news_shock",
+      "target_counties": [
+        "01001",
+        "01003",
+        "01005",
+        "01007",
+        "01009",
+        "01011",
+        "01013",
+        "01015",
+        "01017",
+        "01019",
+        "01021",
+        "01023",
+        "01025",
+        "01027",
+        "01029",
+        "01031",
+        "01033",
+        "01035",
+        "01037",
+        "01039",
+        "01041",
+        "01043",
+        "01045",
+        "01047",
+        "01049",
+        "01051",
+        "01053",
+        "01055",
+        "01057",
+        "01059",
+        "01061",
+        "01063",
+        "01065",
+        "01067",
+        "01069",
+        "01071",
+        "01073",
+        "01075",
+        "01077",
+        "01079",
+        "01081",
+        "01083",
+        "01085",
+        "01087"
+      ],
+      "target_states": {
+        "WATCHLIST": 44
+      }
+    },
+    {
+      "all_county_states": {
+        "AUTO_ARCHIVE": 67
+      },
+      "scenario": "coordinated_template_burst",
+      "target_counties": [
+        "01073"
+      ],
+      "target_states": {
+        "AUTO_ARCHIVE": 1
+      }
+    }
+  ],
+  "synthetic": true
+}

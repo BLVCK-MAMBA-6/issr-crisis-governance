@@ -1,0 +1,160 @@
+{
+  "additionalProperties": false,
+  "description": "Only county-level statistics and configuration references leave the engine.",
+  "properties": {
+    "scenario": {
+      "title": "Scenario",
+      "type": "string"
+    },
+    "county_fips": {
+      "title": "County Fips",
+      "type": "string"
+    },
+    "county_name": {
+      "title": "County Name",
+      "type": "string"
+    },
+    "window_start": {
+      "title": "Window Start",
+      "type": "string"
+    },
+    "window_end": {
+      "title": "Window End",
+      "type": "string"
+    },
+    "synthetic": {
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "state": {
+      "enum": [
+        "ABSTAIN_INSUFFICIENT_DATA",
+        "AUTO_ARCHIVE",
+        "WATCHLIST",
+        "HUMAN_ESCALATION"
+      ],
+      "title": "State",
+      "type": "string"
+    },
+    "composite_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Composite Score",
+      "type": "number"
+    },
+    "undampened_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Undampened Score",
+      "type": "number"
+    },
+    "suppression_flags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Suppression Flags",
+      "type": "array"
+    },
+    "rationale": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Rationale",
+      "type": "array"
+    },
+    "quality": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          }
+        ]
+      },
+      "title": "Quality",
+      "type": "object"
+    },
+    "uncertainty": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Uncertainty",
+      "type": "object"
+    },
+    "spatial": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Spatial",
+      "type": "object"
+    },
+    "calibration_id": {
+      "title": "Calibration Id",
+      "type": "string"
+    },
+    "policy_sha256": {
+      "title": "Policy Sha256",
+      "type": "string"
+    },
+    "input_sha256": {
+      "title": "Input Sha256",
+      "type": "string"
+    },
+    "geography_sha256": {
+      "title": "Geography Sha256",
+      "type": "string"
+    },
+    "engine_version": {
+      "title": "Engine Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "scenario",
+    "county_fips",
+    "county_name",
+    "window_start",
+    "window_end",
+    "synthetic",
+    "state",
+    "composite_score",
+    "undampened_score",
+    "suppression_flags",
+    "rationale",
+    "quality",
+    "uncertainty",
+    "spatial",
+    "calibration_id",
+    "policy_sha256",
+    "input_sha256",
+    "geography_sha256",
+    "engine_version"
+  ],
+  "title": "DecisionRecord",
+  "type": "object"
+}

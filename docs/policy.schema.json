@@ -1,0 +1,247 @@
+{
+  "additionalProperties": false,
+  "description": "Illustrative research thresholds, not empirically certified cutoffs.",
+  "properties": {
+    "window_hours": {
+      "const": 72,
+      "default": 72,
+      "title": "Window Hours",
+      "type": "integer"
+    },
+    "bucket_hours": {
+      "const": 6,
+      "default": 6,
+      "title": "Bucket Hours",
+      "type": "integer"
+    },
+    "history_days": {
+      "const": 14,
+      "default": 14,
+      "title": "History Days",
+      "type": "integer"
+    },
+    "jaccard_threshold": {
+      "default": 0.85,
+      "exclusiveMaximum": 1,
+      "exclusiveMinimum": 0,
+      "title": "Jaccard Threshold",
+      "type": "number"
+    },
+    "burst_limit_per_hour": {
+      "default": 5,
+      "minimum": 1,
+      "title": "Burst Limit Per Hour",
+      "type": "integer"
+    },
+    "burst_author_cap_per_bucket": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Burst Author Cap Per Bucket",
+      "type": "integer"
+    },
+    "entropy_max_nats": {
+      "default": 0.6,
+      "maximum": 0.6931471805599453,
+      "minimum": 0,
+      "title": "Entropy Max Nats",
+      "type": "number"
+    },
+    "disagreement_max": {
+      "default": 0.25,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Disagreement Max",
+      "type": "number"
+    },
+    "high_probability": {
+      "default": 0.7,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "High Probability",
+      "type": "number"
+    },
+    "low_probability": {
+      "default": 0.3,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Low Probability",
+      "type": "number"
+    },
+    "n_min": {
+      "default": 15,
+      "minimum": 1,
+      "title": "N Min",
+      "type": "integer"
+    },
+    "credible_width_max": {
+      "default": 0.35,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Credible Width Max",
+      "type": "number"
+    },
+    "abstention_max": {
+      "default": 0.4,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Abstention Max",
+      "type": "number"
+    },
+    "baseline_day_n_min": {
+      "default": 5,
+      "minimum": 1,
+      "title": "Baseline Day N Min",
+      "type": "integer"
+    },
+    "baseline_sd_floor": {
+      "default": 0.05,
+      "exclusiveMinimum": 0,
+      "title": "Baseline Sd Floor",
+      "type": "number"
+    },
+    "prior_strength_min": {
+      "default": 5.0,
+      "exclusiveMinimum": 0,
+      "title": "Prior Strength Min",
+      "type": "number"
+    },
+    "prior_strength_max": {
+      "default": 100.0,
+      "exclusiveMinimum": 0,
+      "title": "Prior Strength Max",
+      "type": "number"
+    },
+    "lift_scale": {
+      "default": 0.2,
+      "exclusiveMinimum": 0,
+      "title": "Lift Scale",
+      "type": "number"
+    },
+    "acceleration_scale": {
+      "default": 0.2,
+      "exclusiveMinimum": 0,
+      "title": "Acceleration Scale",
+      "type": "number"
+    },
+    "watch_score": {
+      "default": 0.4,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Watch Score",
+      "type": "number"
+    },
+    "escalate_score": {
+      "default": 0.7,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Escalate Score",
+      "type": "number"
+    },
+    "escalate_z": {
+      "default": 2.5,
+      "exclusiveMinimum": 0,
+      "title": "Escalate Z",
+      "type": "number"
+    },
+    "neighbor_z_min": {
+      "default": 2.0,
+      "exclusiveMinimum": 0,
+      "title": "Neighbor Z Min",
+      "type": "number"
+    },
+    "minimum_elevated_neighbors": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Minimum Elevated Neighbors",
+      "type": "integer"
+    },
+    "sustained_buckets": {
+      "default": 3,
+      "maximum": 12,
+      "minimum": 1,
+      "title": "Sustained Buckets",
+      "type": "integer"
+    },
+    "sustained_bucket_n_min": {
+      "default": 4,
+      "minimum": 1,
+      "title": "Sustained Bucket N Min",
+      "type": "integer"
+    },
+    "sustained_rate_excess": {
+      "default": 0.15,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Sustained Rate Excess",
+      "type": "number"
+    },
+    "escalation_volume_ratio": {
+      "default": 1.2,
+      "exclusiveMinimum": 0,
+      "title": "Escalation Volume Ratio",
+      "type": "number"
+    },
+    "escalation_quality_loss_max": {
+      "default": 0.35,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Escalation Quality Loss Max",
+      "type": "number"
+    },
+    "statewide_z_min": {
+      "default": 2.5,
+      "exclusiveMinimum": 0,
+      "title": "Statewide Z Min",
+      "type": "number"
+    },
+    "statewide_county_z_min": {
+      "default": 2.0,
+      "exclusiveMinimum": 0,
+      "title": "Statewide County Z Min",
+      "type": "number"
+    },
+    "statewide_elevated_min": {
+      "default": 40,
+      "maximum": 67,
+      "minimum": 3,
+      "title": "Statewide Elevated Min",
+      "type": "integer"
+    },
+    "statewide_elevated_fraction_min": {
+      "default": 0.6,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Statewide Elevated Fraction Min",
+      "type": "number"
+    },
+    "statewide_nonadjacent_min": {
+      "default": 3,
+      "maximum": 4,
+      "minimum": 2,
+      "title": "Statewide Nonadjacent Min",
+      "type": "integer"
+    },
+    "statewide_coverage_min": {
+      "default": 40,
+      "maximum": 67,
+      "minimum": 3,
+      "title": "Statewide Coverage Min",
+      "type": "integer"
+    },
+    "county_state_ratio_max": {
+      "default": 1.5,
+      "exclusiveMinimum": 0,
+      "title": "County State Ratio Max",
+      "type": "number"
+    },
+    "statewide_multiplier": {
+      "default": 0.35,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Statewide Multiplier",
+      "type": "number"
+    }
+  },
+  "title": "Policy",
+  "type": "object"
+}
